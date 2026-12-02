@@ -29,7 +29,13 @@ abstract class ilDclSelectionRecordFieldModel extends ilDclBaseRecordFieldModel
             return [$this->value];
         }
         if (!$this->getField()->isMulti() && is_array($this->value)) {
-            return array_shift($this->value);
+            // JKN PATCH START - Taiga #2664 - Brandon Anderson - 2026-12-02
+            // Original: return array_shift($this->value);
+            // Do not use array_shift() here: it mutates $this->value, so every
+            // subsequent getValue() call (e.g. export after list rendering) returns null.
+            $values = array_values($this->value);
+            return $values[0] ?? null;
+            // JKN PATCH END
         }
 
         return $this->value;
