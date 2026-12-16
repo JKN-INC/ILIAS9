@@ -31,3 +31,253 @@ tagging#:#no_tag_text_2#:#cliquez sur '%s' et sélectionnez un objet d’apprent
 task#:#task_derived_tasks#:#Tâches###18 05 2020 new variable
 task#:#task_task#:#Tâches###18 05 2020 new variable
 task#:#task_no_task_items#:#Vous n’avez pas de tâche.###18 05 2020 new variable
+rep_robj_xhfp#:#rep_robj_xhfp_obj_xhfp#:#H5P
+rep_robj_xhfp#:#rep_robj_xhfp_obj_xhfp_duplicate#:#Copier H5P
+rep_robj_xhfp#:#rep_robj_xhfp_objs_xhfp#:#H5P
+rep_robj_xhfp#:#rep_robj_xhfp_objs_xhfp_duplicate#:#Copier les H5P
+rep_robj_xhfp#:#rep_robj_xhfp_grp_create_xhfp#:#Créer H5P
+rep_robj_xhfp#:#rep_robj_xhfp_crs_create_xhfp#:#Créer H5P
+rep_robj_xhfp#:#rep_robj_xhfp_cat_create_xhfp#:#Créer H5P
+rep_robj_xhfp#:#rep_robj_xhfp_root_create_xhfp#:#Créer H5P
+rep_robj_xhfp#:#rep_robj_xhfp_fold_create_xhfp#:#Créer H5P
+rep_robj_xhfp#:#rep_robj_xhfp_rbac_create_xhfp#:#Créer H5P
+rep_robj_xhfp#:#rep_robj_xhfp_rep_robj_xhfp_obj_xhfp#:#H5P
+rep_robj_xhfp#:#rep_robj_xhfp_xhfp_add#:#Ajouter
+rep_robj_xhfp#:#rep_robj_xhfp_xhfp_copy#:#Copier
+rep_robj_xhfp#:#rep_robj_xhfp_xhfp_delete#:#Supprimer
+rep_robj_xhfp#:#rep_robj_xhfp_xhfp_edit_permission#:#Modifier l’autorisation
+rep_robj_xhfp#:#rep_robj_xhfp_xhfp_new#:#Créer H5P
+rep_robj_xhfp#:#rep_robj_xhfp_xhfp_read#:#Lire
+rep_robj_xhfp#:#rep_robj_xhfp_xhfp_visible#:#Visible
+rep_robj_xhfp#:#rep_robj_xhfp_xhfp_write#:#Modifier
+rep_robj_xhfp#:#rep_robj_xhfp_actions#:#Actions
+rep_robj_xhfp#:#rep_robj_xhfp_add#:#Ajouter
+rep_robj_xhfp#:#rep_robj_xhfp_add_content#:#Ajouter du contenu
+rep_robj_xhfp#:#rep_robj_xhfp_added_library#:#Ajout de %d nouvelle bibliothèque H5P.
+rep_robj_xhfp#:#rep_robj_xhfp_added_libraries#:#Ajout de %d nouvelles bibliothèques H5P.
+rep_robj_xhfp#:#rep_robj_xhfp_added_library_updated_library#:#Ajout de %d nouvelle bibliothèque H5P et mise à jour de %d bibliothèque existante.
+rep_robj_xhfp#:#rep_robj_xhfp_added_library_updated_libraries#:#Ajout de %d nouvelle bibliothèque H5P et mise à jour de %d bibliothèques existantes.
+rep_robj_xhfp#:#rep_robj_xhfp_added_libraries_updated_library#:#Ajout de %d nouvelles bibliothèques H5P et mise à jour de %d bibliothèque existante.
+rep_robj_xhfp#:#rep_robj_xhfp_added_libraries_updated_libraries#:#Ajout de %d nouvelles bibliothèques H5P et mise à jour de %d bibliothèques existantes.
+rep_robj_xhfp#:#rep_robj_xhfp_all#:#Tous
+rep_robj_xhfp#:#rep_robj_xhfp_author#:#Auteur
+rep_robj_xhfp#:#rep_robj_xhfp_by#:#par
+rep_robj_xhfp#:#rep_robj_xhfp_cancel#:#Annuler
+rep_robj_xhfp#:#rep_robj_xhfp_categories#:#Catégories
+rep_robj_xhfp#:#rep_robj_xhfp_close#:#Fermer
+rep_robj_xhfp#:#rep_robj_xhfp_confirm#:#Confirmer
+rep_robj_xhfp#:#rep_robj_xhfp_confirm_action#:#Confirmer l’action
+rep_robj_xhfp#:#rep_robj_xhfp_confirm_action_text#:#Veuillez confirmer que vous souhaitez continuer. Cette action est irréversible.
+rep_robj_xhfp#:#rep_robj_xhfp_content#:#Contenu
+rep_robj_xhfp#:#rep_robj_xhfp_content_changed#:#Ce contenu a changé depuis votre dernière utilisation.
+rep_robj_xhfp#:#rep_robj_xhfp_content_types#:#Types de contenu
+rep_robj_xhfp#:#rep_robj_xhfp_contents#:#Contenu
+rep_robj_xhfp#:#rep_robj_xhfp_delete#:#Supprimer
+rep_robj_xhfp#:#rep_robj_xhfp_delete_content_confirm#:#Voulez-vous vraiment supprimer le contenu : %s ?
+rep_robj_xhfp#:#rep_robj_xhfp_delete_library_confirm#:#Voulez-vous vraiment supprimer la bibliothèque : %s ?
+rep_robj_xhfp#:#rep_robj_xhfp_delete_library_in_use#:#Vous ne pouvez pas supprimer cette bibliothèque, car certaines bibliothèques ou certains contenus H5P en dépendent encore.
+rep_robj_xhfp#:#rep_robj_xhfp_delete_results_confirm#:#Voulez-vous vraiment supprimer tous les résultats de %s ?
+rep_robj_xhfp#:#rep_robj_xhfp_deleted_content#:#Contenu %s supprimé
+rep_robj_xhfp#:#rep_robj_xhfp_deleted_library#:#Bibliothèque %s supprimée
+rep_robj_xhfp#:#rep_robj_xhfp_deleted_results#:#Résultats de %s supprimés
+rep_robj_xhfp#:#rep_robj_xhfp_description#:#Description
+rep_robj_xhfp#:#rep_robj_xhfp_details#:#Détails
+rep_robj_xhfp#:#rep_robj_xhfp_disable_fullscreen#:#Désactiver le plein écran
+rep_robj_xhfp#:#rep_robj_xhfp_download#:#Télécharger
+rep_robj_xhfp#:#rep_robj_xhfp_download_content#:#Télécharger ce contenu sous forme de fichier H5P.
+rep_robj_xhfp#:#rep_robj_xhfp_edit#:#Modifier
+rep_robj_xhfp#:#rep_robj_xhfp_edit_content#:#Gérer le contenu
+rep_robj_xhfp#:#rep_robj_xhfp_edit_permission#:#Modifier l’autorisation
+rep_robj_xhfp#:#rep_robj_xhfp_embed#:#Intégrer
+rep_robj_xhfp#:#rep_robj_xhfp_embed_include_script#:#Intégrez ce script à votre site Web si vous souhaitez que la taille du contenu intégré s'adapte dynamiquement :
+rep_robj_xhfp#:#rep_robj_xhfp_enable_lrs_content_types#:#Activer les types de contenu dépendant du LRS (Learning Record Store)
+rep_robj_xhfp#:#rep_robj_xhfp_enable_lrs_content_types_info#:#Permet d’utiliser des types de contenu dont le bon fonctionnement repose sur un Learning Record Store pour fonctionner correctement, comme le type de contenu Questionnaire.
+rep_robj_xhfp#:#rep_robj_xhfp_example#:#Exemple
+rep_robj_xhfp#:#rep_robj_xhfp_export#:#Exporter
+rep_robj_xhfp#:#rep_robj_xhfp_files#:#Fichiers :
+rep_robj_xhfp#:#rep_robj_xhfp_finish#:#Terminer
+rep_robj_xhfp#:#rep_robj_xhfp_finished#:#Terminé
+rep_robj_xhfp#:#rep_robj_xhfp_fullscreen#:#Plein écran
+rep_robj_xhfp#:#rep_robj_xhfp_hide_advanced#:#Masquer les options avancées
+rep_robj_xhfp#:#rep_robj_xhfp_libraries_last_refresh#:#Dernière actualisation des bibliothèques : %s
+rep_robj_xhfp#:#rep_robj_xhfp_libraries_refresh#:#Actualiser les bibliothèques
+rep_robj_xhfp#:#rep_robj_xhfp_libraries_refresh_info#:#Actualise la liste des bibliothèques H5P disponibles avec les dernières versions.
+rep_robj_xhfp#:#rep_robj_xhfp_libraries_refreshed#:#Les bibliothèques ont été actualisées avec succès.
+rep_robj_xhfp#:#rep_robj_xhfp_import#:#Importer
+rep_robj_xhfp#:#rep_robj_xhfp_import_content#:#Importer le contenu
+rep_robj_xhfp#:#rep_robj_xhfp_install#:#Installer
+rep_robj_xhfp#:#rep_robj_xhfp_installed#:#Installé
+rep_robj_xhfp#:#rep_robj_xhfp_installed_version#:#Version installée
+rep_robj_xhfp#:#rep_robj_xhfp_keywords#:#Mots-clés
+rep_robj_xhfp#:#rep_robj_xhfp_latest_version#:#Dernière version
+rep_robj_xhfp#:#rep_robj_xhfp_library#:#Bibliothèque
+rep_robj_xhfp#:#rep_robj_xhfp_libraries#:#Bibliothèques
+rep_robj_xhfp#:#rep_robj_xhfp_license#:#Licence
+rep_robj_xhfp#:#rep_robj_xhfp_msg_content_not_editable#:#Le contenu ne peut pas être modifié, car il existe déjà des résultats.
+rep_robj_xhfp#:#rep_robj_xhfp_next_content#:#Contenu suivant
+rep_robj_xhfp#:#rep_robj_xhfp_no#:#Non
+rep_robj_xhfp#:#rep_robj_xhfp_no_content_copyright#:#Aucune information sur les droits d’auteur n’est disponible pour ce contenu.
+rep_robj_xhfp#:#rep_robj_xhfp_not_installed#:#Non installé
+rep_robj_xhfp#:#rep_robj_xhfp_offline#:#Hors ligne
+rep_robj_xhfp#:#rep_robj_xhfp_online#:#En ligne
+rep_robj_xhfp#:#rep_robj_xhfp_only_not_used#:#Non utilisé seulement
+rep_robj_xhfp#:#rep_robj_xhfp_only_runnable#:#Exécutable seulement
+rep_robj_xhfp#:#rep_robj_xhfp_permission_denied#:#Autorisation refusée
+rep_robj_xhfp#:#rep_robj_xhfp_previous_content#:#Contenu précédent
+rep_robj_xhfp#:#rep_robj_xhfp_read#:#Lire
+rep_robj_xhfp#:#rep_robj_xhfp_results#:#Résultats
+rep_robj_xhfp#:#rep_robj_xhfp_rights_of_use#:#Droits d’utilisation
+rep_robj_xhfp#:#rep_robj_xhfp_runnable#:#Exécutable
+rep_robj_xhfp#:#rep_robj_xhfp_save#:#Enregistrer
+rep_robj_xhfp#:#rep_robj_xhfp_send_usage_statistics#:#Contribuer automatiquement aux statistiques d’utilisation
+rep_robj_xhfp#:#rep_robj_xhfp_send_usage_statistics_info#:#Les statistiques d’utilisation seront transmises automatiquement pour aider les développeurs à mieux comprendre l’utilisation de H5P et à déterminer les améliorations possibles. Pour en savoir plus sur les données recueillies, consultez %s.
+rep_robj_xhfp#:#rep_robj_xhfp_settings#:#Paramètres
+rep_robj_xhfp#:#rep_robj_xhfp_settings_saved#:#Paramètres enregistrés
+rep_robj_xhfp#:#rep_robj_xhfp_show#:#Afficher
+rep_robj_xhfp#:#rep_robj_xhfp_show_advanced#:#Afficher les options avancées
+rep_robj_xhfp#:#rep_robj_xhfp_show_less#:#Afficher moins
+rep_robj_xhfp#:#rep_robj_xhfp_show_more#:#Afficher plus
+rep_robj_xhfp#:#rep_robj_xhfp_size#:#Taille
+rep_robj_xhfp#:#rep_robj_xhfp_solve_only_once#:#Résoudre le contenu une seule fois
+rep_robj_xhfp#:#rep_robj_xhfp_solve_only_once_info#:#Remarque : pour certains contenus, il peut être nécessaire de désactiver le bouton de solution ou de nouvel essai.
+rep_robj_xhfp#:#rep_robj_xhfp_solved_all_contents#:#Vous avez déjà résolu tout le contenu.
+rep_robj_xhfp#:#rep_robj_xhfp_solved_content#:#Vous avez déjà résolu ce contenu.
+rep_robj_xhfp#:#rep_robj_xhfp_source#:#Source
+rep_robj_xhfp#:#rep_robj_xhfp_start_over#:#Vous allez recommencer.
+rep_robj_xhfp#:#rep_robj_xhfp_status#:#Statut
+rep_robj_xhfp#:#rep_robj_xhfp_sublevel#:#Sous-niveau
+rep_robj_xhfp#:#rep_robj_xhfp_summary#:#Résumé
+rep_robj_xhfp#:#rep_robj_xhfp_thumbnail#:#Miniature
+rep_robj_xhfp#:#rep_robj_xhfp_title#:#Titre
+rep_robj_xhfp#:#rep_robj_xhfp_tutorial#:#Tutoriel
+rep_robj_xhfp#:#rep_robj_xhfp_updated_library#:#%d ancienne bibliothèque H5P mise à jour.
+rep_robj_xhfp#:#rep_robj_xhfp_updated_libraries#:#%d anciennes bibliothèques H5P mises à jour.
+rep_robj_xhfp#:#rep_robj_xhfp_upgrade#:#Mettre à niveau
+rep_robj_xhfp#:#rep_robj_xhfp_upgrade_available#:#Mise à niveau disponible
+rep_robj_xhfp#:#rep_robj_xhfp_upload#:#Téléverser
+rep_robj_xhfp#:#rep_robj_xhfp_upload_library#:#Téléverser la bibliothèque
+rep_robj_xhfp#:#rep_robj_xhfp_uploaded_files#:#Les fichiers suivants ont été téléversés vers %s :
+rep_robj_xhfp#:#rep_robj_xhfp_usage_contents#:#Contenu qui l’utilise
+rep_robj_xhfp#:#rep_robj_xhfp_usage_libraries#:#Bibliothèques qui l’utilisent
+rep_robj_xhfp#:#rep_robj_xhfp_user#:#Utilisateur
+rep_robj_xhfp#:#rep_robj_xhfp_version#:#Version
+rep_robj_xhfp#:#rep_robj_xhfp_view_content_copyright#:#Afficher les renseignements sur les droits d’auteur de ce contenu.
+rep_robj_xhfp#:#rep_robj_xhfp_view_embed_code#:#Afficher le code d’intégration de ce contenu.
+rep_robj_xhfp#:#rep_robj_xhfp_visible#:#Visible
+rep_robj_xhfp#:#rep_robj_xhfp_write#:#Modifier
+rep_robj_xhfp#:#rep_robj_xhfp_year#:#Année
+rep_robj_xhfp#:#rep_robj_xhfp_yes#:#Oui
+rep_robj_xhfp#:#rep_robj_xhfp_delete_old_events#:#Supprimer les anciens journaux d’événements
+rep_robj_xhfp#:#rep_robj_xhfp_delete_old_events_description#:#Supprime les anciens journaux d’événements générés par H5P
+rep_robj_xhfp#:#rep_robj_xhfp_delete_old_tmp_files#:#Supprimer les anciens fichiers temporaires
+rep_robj_xhfp#:#rep_robj_xhfp_delete_old_tmp_files_description#:#Supprime les anciens fichiers temporaires générés par H5P
+rep_robj_xhfp#:#rep_robj_xhfp_object_not_found#:#Le H5P demandé est introuvable.
+rep_robj_xhfp#:#rep_robj_xhfp_msg_invalid_ref_ids#:#Les ref-id soumis ne sont pas valides.
+rep_robj_xhfp#:#rep_robj_xhfp_msg_invalid_ref_id#:#Le ref-id soumis n’est pas valide.
+rep_robj_xhfp#:#rep_robj_xhfp_msg_invalid_email#:#L’adresse courriel soumise n’est pas valide.
+rep_robj_xhfp#:#rep_robj_xhfp_msg_number_less_than#:#Le nombre soumis doit être inférieur ou égal à %d.
+rep_robj_xhfp#:#rep_robj_xhfp_back#:#Retour
+rep_robj_xhfp#:#rep_robj_xhfp_no_content#:#Il n’y a pas encore de contenu.
+rep_robj_xhfp#:#rep_robj_xhfp_other#:#Autre
+rep_robj_xhfp#:#rep_robj_xhfp_library_not_found#:#La bibliothèque demandée est introuvable.
+rep_robj_xhfp#:#rep_robj_xhfp_library_update_available#:#Une nouvelle version de cette bibliothèque est disponible. Cliquez sur %s pour la mettre à jour maintenant.
+rep_robj_xhfp#:#rep_robj_xhfp_here#:#ici
+rep_robj_xhfp#:#rep_robj_xhfp_screenshots#:#Captures d’écran
+rep_robj_xhfp#:#rep_robj_xhfp_screenshot_x_of_y#:#Capture d’écran %d sur %d
+rep_robj_xhfp#:#rep_robj_xhfp_show_screenshots#:#Afficher
+rep_robj_xhfp#:#rep_robj_xhfp_perm_settings#:#Autorisations
+rep_robj_xhfp#:#rep_robj_xhfp_dependencies#:#Dépendances
+rep_robj_xhfp#:#rep_robj_xhfp_move_up#:#Déplacer vers le haut
+rep_robj_xhfp#:#rep_robj_xhfp_move_down#:#Déplacer vers le bas
+rep_robj_xhfp#:#rep_robj_xhfp_result_count#:#Nombre de résultats
+rep_robj_xhfp#:#rep_robj_xhfp_avg_score#:#Score moyen
+rep_robj_xhfp#:#rep_robj_xhfp_high_score#:#Score élevé
+rep_robj_xhfp#:#rep_robj_xhfp_score#:#Score
+rep_robj_xhfp#:#rep_robj_xhfp_cant_reset#:#Impossible de réinitialiser les données, car le contenu ne peut être résolu qu’une seule fois.
+rep_robj_xhfp#:#rep_robj_xhfp_reset#:#Réinitialiser
+rep_robj_xhfp#:#rep_robj_xhfp_confirm_finish_message#:#Vous n’avez pas soumis autant de résultats qu’il y a de contenu. Si cet objet contient du contenu impossible à résoudre, vous pouvez ignorer cet avis.
+rep_robj_xhfp#:#rep_robj_xhfp_confirm_finish#:#Terminer tout le contenu
+rep_robj_xhfp#:#rep_robj_xhfp_content_loading#:#Veuillez patienter pendant le chargement du contenu.
+rep_robj_xhfp#:#rep_robj_xhfp_truncate_results_confirm#:#Voulez-vous vraiment supprimer TOUS les résultats de cet objet ?
+rep_robj_xhfp#:#rep_robj_xhfp_truncate_results#:#Supprimer tous les résultats utilisateur
+rep_robj_xhfp#:#rep_robj_xhfp_user_not_found#:#Les utilisateurs demandés sont introuvables.
+rep_robj_xhfp#:#rep_robj_xhfp_allow_h5p_imports#:#Autoriser les importations H5P
+rep_robj_xhfp#:#rep_robj_xhfp_allow_h5p_imports_info#:#Si cette option est activée, les utilisateurs peuvent importer du contenu H5P.
+rep_robj_xhfp#:#rep_robj_xhfp_manage_library_contents#:#Gérer le contenu
+rep_robj_xhfp#:#rep_robj_xhfp_unknown#:#Inconnu
+rep_robj_xhfp#:#rep_robj_xhfp_owner#:#Propriétaire
+rep_robj_xhfp#:#rep_robj_xhfp_created_at#:#Créé à
+rep_robj_xhfp#:#rep_robj_xhfp_updated_at#:#Mis à jour à
+rep_robj_xhfp#:#rep_robj_xhfp_parent_type#:#Type parent
+rep_robj_xhfp#:#rep_robj_xhfp_parent_obj#:#Identifiant parent
+rep_robj_xhfp#:#rep_robj_xhfp_migrate_all#:#Migrer les contenus
+rep_robj_xhfp#:#rep_robj_xhfp_migrate_info#:#ATTENTION : vous êtes sur le point d'effectuer une migration côté client. Veuillez ne pas quitter cette page ni fermer cette fenêtre modale tant que vous n'avez pas reçu les informations nécessaires. Vous pouvez lancer cette migration à l'aide de l'action ci-dessous.
+rep_robj_xhfp#:#rep_robj_xhfp_start_migration#:#Démarrer la migration
+rep_robj_xhfp#:#rep_robj_xhfp_migration_success#:#Vous avez effectué avec succès la migration côté client. Vous pouvez nettoyer les données de la bibliothèque ou recharger la page à l'aide des actions ci-dessous. Veuillez noter qu'après la fermeture de cette fenêtre modale, le tableau affiché pourrait ne plus être à jour.
+rep_robj_xhfp#:#rep_robj_xhfp_reload_page#:#Recharger la page
+rep_robj_xhfp#:#rep_robj_xhfp_content_not_found#:#Le contenu demandé est introuvable.
+rep_robj_xhfp#:#rep_robj_xhfp_msg_no_results#:#Il n’y a pas encore de résultats pour ce contenu.
+rep_robj_xhfp#:#rep_robj_xhfp_attempts#:#Tentatives
+rep_robj_xhfp#:#rep_robj_xhfp_score_info#:#Informations sur le score
+rep_robj_xhfp#:#rep_robj_xhfp_avg_duration#:#Durée moyenne
+rep_robj_xhfp#:#rep_robj_xhfp_max_score#:#Score maximal
+rep_robj_xhfp#:#rep_robj_xhfp_user_score#:#Score obtenu
+rep_robj_xhfp#:#rep_robj_xhfp_finished_at#:#Date de fin
+rep_robj_xhfp#:#rep_robj_xhfp_opened_at#:#Date de début
+rep_robj_xhfp#:#rep_robj_xhfp_duration#:#Durée
+rep_robj_xhfp#:#rep_robj_xhfp_user_count#:#Résolu par
+rep_robj_xhfp#:#rep_robj_xhfp_low_score#:#Score faible
+rep_robj_xhfp#:#rep_robj_xhfp_results_of#:#Résultats de
+rep_robj_xhfp#:#rep_robj_xhfp_export_results#:#Exporter tous les résultats
+rep_robj_xhfp#:#rep_robj_xhfp_confirm_export_results#:#Vous êtes sur le point d’exporter TOUS les résultats. Cette opération peut prendre un certain temps. Voulez-vous continuer ?
+rep_robj_xhfp#:#rep_robj_xhfp_missing_main_library#:#Impossible de créer le contenu, car la bibliothèque suivante n’est pas installée : @library
+rep_robj_xhfp#:#rep_robj_xhfp_missing_required_library#:#Impossible de créer le contenu, car la bibliothèque suivante n’est pas installée : @library
+rep_robj_xhfp#:#rep_robj_xhfp_library_upload_not_allowed#:#Impossible de créer le contenu, car une ou plusieurs bibliothèques ne sont pas installées et leur importation à partir du contenu n’est pas autorisée.
+rep_robj_xhfp#:#rep_robj_xhfp_delete_exports#:#Supprimer les fichiers d’exportation
+rep_robj_xhfp#:#rep_robj_xhfp_delete_exports_description#:#Supprime les fichiers d’exportation (.h5p) qui n’ont pas pu être retirés pendant une exportation (annulation, erreur, etc.).
+copg_pgcp_pchfp#:#copg_pgcp_pchfp_cmd_insert#:#Insérer H5P
+ui_uihk_usrto#:#ui_uihk_usrto_settings#:#Paramètres
+ui_uihk_usrto#:#ui_uihk_usrto_settings_allowed_global_roles#:#Disponible pour
+ui_uihk_usrto#:#ui_uihk_usrto_settings_allowed_global_roles_info#:#Sélectionnez les rôles globaux autorisés à utiliser UsurperIdentité.
+ui_uihk_usrto#:#ui_uihk_usrto_settings_allow_admin_impersonation#:#Se faire passer pour des administrateurs
+ui_uihk_usrto#:#ui_uihk_usrto_settings_allow_admin_impersonation_info#:#Si cette option est activée, les utilisateurs ayant accès à UsurperIdentité peuvent se faire passer pour des administrateurs.
+ui_uihk_usrto#:#ui_uihk_usrto_group#:#Groupe
+ui_uihk_usrto#:#ui_uihk_usrto_groups#:#Groupes
+ui_uihk_usrto#:#ui_uihk_usrto_group_title#:#Titre
+ui_uihk_usrto#:#ui_uihk_usrto_group_description#:#Description
+ui_uihk_usrto#:#ui_uihk_usrto_group_restriction_members#:#Limiter aux membres du groupe
+ui_uihk_usrto#:#ui_uihk_usrto_group_restriction_members_info#:#Si cette option est activée, les membres de ce groupe ne sont autorisés à se faire passer que pour d’autres membres de ce groupe.
+ui_uihk_usrto#:#ui_uihk_usrto_group_restriction_roles#:#Limiter aux rôles globaux
+ui_uihk_usrto#:#ui_uihk_usrto_group_restriction_roles_info#:#Si cette option est activée, les membres de ce groupe ne peuvent se faire passer que pour les utilisateurs affectés aux rôles globaux sélectionnés. <br> Cette option peut être utilisée en combinaison avec « Limiter aux membres du groupe ».
+ui_uihk_usrto#:#ui_uihk_usrto_group_allowed_roles#:#Rôles globaux autorisés
+ui_uihk_usrto#:#ui_uihk_usrto_group_members#:#Membres du groupe
+ui_uihk_usrto#:#ui_uihk_usrto_group_filter_min_member_amount#:#Nombre minimal de membres
+ui_uihk_usrto#:#ui_uihk_usrto_group_table_member_amount#:#Membres
+ui_uihk_usrto#:#ui_uihk_usrto_group_table_no_members#:#Il n’y a aucun membre dans ce groupe.
+ui_uihk_usrto#:#ui_uihk_usrto_group_table_restriction#:#Restrictions
+ui_uihk_usrto#:#ui_uihk_usrto_group_table_restriction_status_members#:#Membres
+ui_uihk_usrto#:#ui_uihk_usrto_group_table_restriction_status_roles#:#Rôles
+ui_uihk_usrto#:#ui_uihk_usrto_group_table_restriction_status_none#:#Aucun
+ui_uihk_usrto#:#ui_uihk_usrto_group_action_add#:#Ajouter un groupe
+ui_uihk_usrto#:#ui_uihk_usrto_group_action_edit#:#Modifier
+ui_uihk_usrto#:#ui_uihk_usrto_group_action_delete#:#Supprimer
+ui_uihk_usrto#:#ui_uihk_usrto_group_action_edit_members#:#Modifier les membres
+ui_uihk_usrto#:#ui_uihk_usrto_tool_title#:#UsurperIdentité
+ui_uihk_usrto#:#ui_uihk_usrto_tool_title_leave#:#Arrêter l’usurpation d’identité
+ui_uihk_usrto#:#ui_uihk_usrto_tool_title_search#:#Rechercher des utilisateurs
+ui_uihk_usrto#:#ui_uihk_usrto_msg_invalid_original_user#:#Vous ne pouvez pas usurper l’identité d’un autre utilisateur lorsque vous êtes connecté en tant que %s.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_invalid_permissions#:#Vous n’êtes pas autorisé à usurper l’identité de %s.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_invalid_ref_ids#:#Un ou plusieurs identifiants de référence (ref-id) ne sont pas valides.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_invalid_ref_id#:#Cet identifiant de référence (ref-id) n’est pas valide.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_invalid_email#:#Cette adresse courriel n’est pas valide.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_invalid_range_number#:#Ce nombre est hors limites. Il doit être compris entre %d et %d.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_invalid_range_text#:#Cette longueur de texte est hors limites. Elle doit être comprise entre %d et %d caractères.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_impersonation_success#:#Vous êtes maintenant connecté en tant que %s.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_settings_success#:#Paramètres enregistrés.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_group_success#:#Groupe enregistré.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_group_deleted#:#Groupe supprimé.
+ui_uihk_usrto#:#ui_uihk_usrto_msg_group_not_found#:#Le groupe demandé est introuvable.
+ui_uihk_usrto#:#ui_uihk_usrto_general_action_impersonate#:#Usurper l’identité
+ui_uihk_usrto#:#ui_uihk_usrto_general_action_back#:#Retour
+ui_uihk_usrto#:#ui_uihk_usrto_status_original_login#:#Utilisateur d’origine
+ui_uihk_usrto#:#ui_uihk_usrto_status_impersonated_login#:#Utilisateur usurpé
